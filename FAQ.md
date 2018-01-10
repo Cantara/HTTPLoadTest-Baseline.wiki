@@ -14,4 +14,4 @@ Resolving is (as of now) a simplified two-step process, where "normal" variables
 
 #### What is a sensible number of threads for a single-node LoadTest?
 
-For typical testing of REST-API flows, you should be able to run 10-30 concurrent threads with no deviations. If you try  large number of threads, like 100 to 1000 concurrent threads you should expect some deviation from environment and infrastructure. If running a lot of concurrent thread, be aware that the /health endpoint might be unstable which may have the container manager try to restart your container.
+For typical testing of REST-API flows, you should be able to run 10-30 concurrent threads with no deviations. If you try  large number of threads, like 100 to 1000 concurrent threads you should expect some deviation from environment and infrastructure. If running a very many concurrent threads, be aware that the /health endpoint might be unstable which may have the container manager try to restart your container.

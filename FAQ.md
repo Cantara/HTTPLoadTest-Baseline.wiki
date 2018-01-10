@@ -11,3 +11,7 @@ The main goal for this code base is to simplify Companies efforts in ensuring th
 The first thing you should know, is that variables are organized as inheritance where the most detailed scope might overwrite variables inherited. The hierarchy begin with the property-file defined variables at the top. The next level is LoadTest global variables which are shared between the Read TestSpecification and write TestSpecification. The lowest level is command-specific variables which are defined for the command in the TestSpecification. Request-response (result)-generated variables from the previous command is added to the next command variable-map.
 
 Resolving is (as of now) a simplified two-step process, where "normal" variables are resolved before "functions". An example on a function is the #fizzle-keyword, which is a function which allow you to randomize values or option from a set/list.
+
+#### What is a sensible number of threads for a single-node LoadTest?
+
+For typical testing of REST-API flows, you should be able to run 10-30 concurrent threads with no deviations. If you try  large number of threads, like 100 to 1000 concurrent threads you should expect some deviation from environment and infrastructure. 
